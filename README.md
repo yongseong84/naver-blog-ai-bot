@@ -10,9 +10,9 @@ Google 최신 Material You (Material Design 3) 스타일의 세련된 데스크�
 ### 방법 1. EXE 실행 파일로 바로 실행 (가장 추천!)
 파이썬 명령어 없이 윈도우 탐색기에서 더블클릭만으로 실행할 수 있습니다:
 
-* **실행 파일 위치:**
-  * 📂 [NaverBlogAI.exe](file:///d:/1.%20%EA%B0%90%EC%82%AC/2.%20%EB%82%B4%EB%B6%80%EA%B0%90%EC%82%AC_%EC%A0%9C%EB%B3%B4/25.%20DL%20E&C%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%A0%90%EA%B2%80_2611/naver_blog_bot/dist/NaverBlogAI/NaverBlogAI.exe)
-  * 또는 폴더 내의 [NaverBlogAI_실행.bat](file:///d:/1.%20%EA%B0%90%EC%82%AC/2.%20%EB%82%B4%EB%B6%80%EA%B0%90%EC%82%AC_%EC%A0%9C%EB%B3%B4/25.%20DL%20E&C%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%A0%90%EA%B2%80_2611/naver_blog_bot/NaverBlogAI_%EC%8B%A4%ED%96%89.bat) 더블클릭
+* **실행 파일 위치:** `dist\NaverBlogAI\NaverBlogAI.exe`
+  * 또는 폴더 내의 `NaverBlogAI_실행.bat` 더블클릭
+  * `dist\` 는 `.gitignore`에 포함되어 있으므로 저장소에는 들어 있지 않습니다. 위 "EXE 다시 빌드하기" 절차로 직접 빌드하거나, 릴리스 자산으로 배포하세요.
 
 ---
 
@@ -22,6 +22,14 @@ cd naver_blog_bot
 python gui.py
 ```
 *(기존 터미널 콘솔 모드로 실행하고 싶으신 경우: `python run.py`)*
+
+### 방법 3. GitHub 저장소에서 내려받아 실행
+```powershell
+git clone https://github.com/yongseong84/naver-blog-ai-bot.git
+cd naver-blog-ai-bot
+pip install -r requirements.txt
+python gui.py
+```
 
 ### EXE 다시 빌드하기 (개발자용)
 `NaverBlogAI.spec` 이 저장소에 포함되어 있어 동일한 onedir 번들을 다시 만들 수 있습니다.
