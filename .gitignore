@@ -1,0 +1,18 @@
+﻿# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- 실행/상태 파일 ---
+.env
+comment_state.json
+*.log
+
+# --- 빌드 산출물 (재빌드 가능: pyinstaller NaverBlogAI.spec --noconfirm --clean) ---
+build/
+dist/
